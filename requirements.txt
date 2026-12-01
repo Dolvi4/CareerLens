@@ -1,0 +1,20 @@
+# Core Web UI
+streamlit>=1.50.0
+
+# PDF Processing
+PyMuPDF>=1.24.0
+
+# Machine Learning & Numerical Computing
+scikit-learn>=1.4.0
+
+# Data Visualization
+plotly>=5.22.0
+
+# Generative AI (Google Gemini)
+google-genai>=1.0.0
+
+# Environment Variables
+python-dotenv>=1.0.1
+
+# Automated Testing
+pytest>=8.0.0

@@ -1,0 +1,535 @@
+/* =========================================================
+   CareerLens – Modern AI SaaS Design System (Light Theme)
+   ========================================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --cl-bg: #F8FAFC;
+    --cl-surface: #FFFFFF;
+    --cl-surface-soft: #F1F5F9;
+    --cl-border: #E2E8F0;
+    --cl-text-primary: #1E1B4B;
+    --cl-text-secondary: #475569;
+    --cl-text-muted: #64748B;
+    --cl-accent: #4F46E5;
+    --cl-accent-2: #7C3AED;
+    --cl-accent-soft: #EEF2FF;
+    --cl-success: #059669;
+    --cl-success-soft: #ECFDF5;
+    --cl-warning: #D97706;
+    --cl-warning-soft: #FFFBEB;
+    --cl-info: #0284C7;
+    --cl-info-soft: #F0F9FF;
+    --cl-radius: 14px;
+    --cl-shadow: 0 1px 3px rgba(30, 27, 75, 0.05), 0 6px 20px rgba(79, 70, 229, 0.04);
+}
+
+/* Global Typography & Canvas */
+html, body, [class*="css"] {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    color: var(--cl-text-primary);
+}
+
+h2, h3 {
+    color: var(--cl-text-primary);
+    letter-spacing: -0.015em;
+    font-weight: 700;
+}
+
+.stApp {
+    background-color: var(--cl-bg);
+    overflow-x: hidden;
+}
+
+.block-container {
+    padding-top: 3.4rem;
+    padding-bottom: 2.5rem;
+    max-width: 1180px;
+}
+
+/* Hide Streamlit's default menu & footer clutter */
+#MainMenu {visibility: hidden;}
+footer {visibility: hidden;}
+header[data-testid="stHeader"] {
+    background: rgba(248, 250, 252, 0.85);
+    backdrop-filter: blur(8px);
+}
+
+/* Sidebar Styling */
+section[data-testid="stSidebar"] {
+    background: linear-gradient(180deg, #FFFFFF 0%, #F8FAFC 100%);
+    border-right: 1px solid var(--cl-border);
+}
+
+section[data-testid="stSidebar"] .block-container {
+    padding-top: 1.25rem;
+}
+
+.cl-sidebar-brand {
+    background: linear-gradient(135deg, #4F46E5 0%, #7C3AED 100%);
+    border-radius: var(--cl-radius);
+    padding: 1.05rem 1.15rem;
+    color: #FFFFFF;
+    margin-bottom: 1rem;
+    box-shadow: 0 8px 20px rgba(79, 70, 229, 0.22);
+}
+
+.cl-sidebar-brand-title {
+    font-size: 1.18rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    margin: 0;
+    color: #FFFFFF;
+}
+
+.cl-sidebar-brand-sub {
+    font-size: 0.78rem;
+    opacity: 0.92;
+    margin-top: 0.25rem;
+    color: #E0E7FF;
+}
+
+.cl-nav-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--cl-text-muted);
+    margin: 0.55rem 0 0.4rem 0.25rem;
+}
+
+/* Sidebar Nav Buttons */
+section[data-testid="stSidebar"] div.stButton > button {
+    width: 100%;
+    text-align: left;
+    justify-content: flex-start;
+    border-radius: 10px;
+    padding: 0.56rem 0.85rem;
+    font-size: 0.9rem;
+    font-weight: 500;
+    border: 1px solid transparent;
+    background-color: transparent;
+    color: var(--cl-text-secondary);
+    transition: all 0.16s ease;
+    margin-bottom: 0.15rem;
+}
+
+section[data-testid="stSidebar"] div.stButton > button:hover {
+    background-color: var(--cl-accent-soft);
+    color: var(--cl-accent);
+    border-color: #C7D2FE;
+}
+
+section[data-testid="stSidebar"] div.stButton > button[kind="primary"] {
+    background: linear-gradient(135deg, #EEF2FF 0%, #F5F3FF 100%);
+    color: #3730A3;
+    border: 1px solid #C7D2FE;
+    font-weight: 700;
+    box-shadow: 0 2px 6px rgba(79, 70, 229, 0.08);
+}
+
+/* Sidebar Workspace Status Panel */
+.cl-sidebar-status {
+    background: var(--cl-surface);
+    border: 1px solid var(--cl-border);
+    border-radius: 12px;
+    padding: 0.85rem 0.95rem;
+    margin-top: 1rem;
+    font-size: 0.8rem;
+}
+
+.cl-status-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.28rem 0;
+    color: var(--cl-text-secondary);
+}
+
+/* Page Header / Hero Banner */
+.cl-hero {
+    background: linear-gradient(135deg, #EEF2FF 0%, #F5F3FF 48%, #FFFFFF 100%);
+    border: 1px solid #E0E7FF;
+    border-radius: 16px;
+    padding: 1.5rem 1.75rem;
+    margin-bottom: 1.25rem;
+    box-shadow: var(--cl-shadow);
+    box-sizing: border-box;
+}
+
+.cl-hero-badge {
+    display: inline-block;
+    background: rgba(79, 70, 229, 0.1);
+    color: #4338CA;
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 0.24rem 0.7rem;
+    border-radius: 999px;
+    margin-bottom: 0.6rem;
+    letter-spacing: 0.02em;
+}
+
+.cl-hero h1 {
+    font-size: 1.75rem;
+    font-weight: 800;
+    color: var(--cl-text-primary);
+    margin: 0 0 0.4rem 0;
+    letter-spacing: -0.025em;
+    line-height: 1.25;
+}
+
+.cl-hero p {
+    font-size: 0.96rem;
+    color: var(--cl-text-secondary);
+    margin: 0;
+    line-height: 1.55;
+}
+
+/* Standard Page Header */
+.cl-page-header {
+    margin-bottom: 1.25rem;
+    padding-bottom: 0.9rem;
+    border-bottom: 1px solid var(--cl-border);
+}
+
+.cl-page-header h1 {
+    font-size: 1.6rem;
+    font-weight: 800;
+    color: var(--cl-text-primary);
+    margin: 0 0 0.3rem 0;
+    letter-spacing: -0.02em;
+    line-height: 1.25;
+}
+
+.cl-page-header p {
+    font-size: 0.94rem;
+    color: var(--cl-text-secondary);
+    margin: 0;
+    line-height: 1.5;
+}
+
+/* SaaS Cards (natural height, never stretched to overlap) */
+.cl-card {
+    background: var(--cl-surface);
+    border: 1px solid var(--cl-border);
+    border-radius: var(--cl-radius);
+    padding: 1.15rem 1.25rem;
+    box-shadow: var(--cl-shadow);
+    margin-bottom: 0.9rem;
+    box-sizing: border-box;
+    width: 100%;
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+}
+
+.cl-card-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.45rem;
+}
+
+.cl-card-title {
+    font-size: 0.98rem;
+    font-weight: 700;
+    color: var(--cl-text-primary);
+    margin: 0;
+    line-height: 1.35;
+}
+
+.cl-card-muted {
+    font-size: 0.88rem;
+    color: var(--cl-text-secondary);
+    line-height: 1.55;
+    margin: 0;
+}
+
+/* Responsive CSS Grid for Career Tips & Card Grids */
+.cl-tips-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+    margin-bottom: 1.25rem;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+@media (max-width: 768px) {
+    .cl-tips-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.cl-tip-card {
+    background: var(--cl-surface);
+    border: 1px solid var(--cl-border);
+    border-radius: var(--cl-radius);
+    padding: 1.15rem 1.25rem;
+    box-shadow: var(--cl-shadow);
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+}
+
+.cl-tip-title {
+    font-size: 0.98rem;
+    font-weight: 700;
+    color: var(--cl-text-primary);
+    line-height: 1.35;
+    margin: 0;
+}
+
+.cl-tip-body {
+    font-size: 0.88rem;
+    color: var(--cl-text-secondary);
+    line-height: 1.55;
+    margin: 0;
+}
+
+/* KPI Metric Card */
+.cl-metric-card {
+    background: var(--cl-surface);
+    border: 1px solid var(--cl-border);
+    border-top: 3px solid var(--cl-accent);
+    border-radius: var(--cl-radius);
+    padding: 0.95rem 1.1rem;
+    box-shadow: var(--cl-shadow);
+    margin-bottom: 0.75rem;
+    box-sizing: border-box;
+    min-height: 118px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.cl-metric-label {
+    font-size: 0.74rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.055em;
+    color: var(--cl-text-muted);
+    margin-bottom: 0.35rem;
+}
+
+.cl-metric-value {
+    font-size: clamp(1.12rem, 1.7vw, 1.48rem);
+    font-weight: 800;
+    color: var(--cl-text-primary);
+    line-height: 1.22;
+    overflow-wrap: break-word;
+    word-break: break-word;
+}
+
+.cl-metric-sub {
+    font-size: 0.78rem;
+    color: var(--cl-text-muted);
+    margin-top: 0.35rem;
+    line-height: 1.35;
+}
+
+/* Badges & Skill Pills */
+.cl-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.2rem 0.62rem;
+    border-radius: 999px;
+    font-size: 0.73rem;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+    white-space: nowrap;
+}
+
+.cl-badge-neutral {
+    background: var(--cl-surface-soft);
+    color: var(--cl-text-secondary);
+    border: 1px solid var(--cl-border);
+}
+
+.cl-badge-indigo {
+    background: var(--cl-accent-soft);
+    color: #4338CA;
+    border: 1px solid #C7D2FE;
+}
+
+.cl-badge-success {
+    background: var(--cl-success-soft);
+    color: var(--cl-success);
+    border: 1px solid #A7F3D0;
+}
+
+.cl-badge-warning {
+    background: var(--cl-warning-soft);
+    color: var(--cl-warning);
+    border: 1px solid #FDE68A;
+}
+
+.cl-badge-info {
+    background: var(--cl-info-soft);
+    color: var(--cl-info);
+    border: 1px solid #BAE6FD;
+}
+
+/* Empty State Box */
+.cl-empty-state {
+    background: var(--cl-surface);
+    border: 1.5px dashed #CBD5E1;
+    border-radius: 16px;
+    padding: 1.85rem 1.4rem;
+    text-align: center;
+    margin: 0.5rem 0 1.25rem 0;
+    box-sizing: border-box;
+}
+
+.cl-empty-icon {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.cl-empty-title {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--cl-text-primary);
+    margin-bottom: 0.35rem;
+}
+
+.cl-empty-desc {
+    font-size: 0.9rem;
+    color: var(--cl-text-secondary);
+    max-width: 560px;
+    margin: 0 auto 0.75rem auto;
+    line-height: 1.55;
+}
+
+/* Workflow Stepper Cards */
+.cl-step-card {
+    background: var(--cl-surface);
+    border: 1px solid var(--cl-border);
+    border-radius: 12px;
+    padding: 1rem 1.05rem;
+    margin-bottom: 0.75rem;
+    box-shadow: var(--cl-shadow);
+    box-sizing: border-box;
+}
+
+.cl-step-num {
+    display: inline-flex;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: var(--cl-accent-soft);
+    color: var(--cl-accent);
+    font-weight: 700;
+    font-size: 0.8rem;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 0.5rem;
+}
+
+/* Disclaimer Box */
+.cl-disclaimer {
+    background: #F8FAFC;
+    border: 1px solid var(--cl-border);
+    border-left: 4px solid var(--cl-accent);
+    border-radius: 10px;
+    padding: 0.85rem 1.1rem;
+    font-size: 0.84rem;
+    color: var(--cl-text-secondary);
+    line-height: 1.5;
+    margin-top: 0.5rem;
+}
+
+/* Styled native Streamlit containers, expanders, tabs & progress bars */
+div[data-testid="stVerticalBlockBorderWrapper"] {
+    background-color: var(--cl-surface);
+    border-radius: var(--cl-radius);
+    border-color: var(--cl-border);
+    box-shadow: var(--cl-shadow);
+}
+
+div[data-testid="stExpander"] {
+    background-color: var(--cl-surface);
+    border: 1px solid var(--cl-border);
+    border-radius: 12px;
+}
+
+div[data-testid="stTabs"] button[role="tab"] {
+    font-weight: 600;
+    color: var(--cl-text-secondary);
+}
+
+div[data-testid="stTabs"] button[role="tab"][aria-selected="true"] {
+    color: var(--cl-accent);
+}
+
+div[data-testid="stProgress"] > div > div > div > div {
+    background: linear-gradient(90deg, #4F46E5 0%, #7C3AED 100%);
+}
+
+/* Primary Buttons in Main Content */
+div.stButton > button[kind="primary"] {
+    background: linear-gradient(135deg, #4F46E5 0%, #6D28D9 100%);
+    color: #FFFFFF;
+    border: none;
+    border-radius: 10px;
+    font-weight: 600;
+    padding: 0.52rem 1.1rem;
+    box-shadow: 0 4px 12px rgba(79, 70, 229, 0.22);
+    transition: transform 0.12s ease, box-shadow 0.15s ease;
+}
+
+div.stButton > button[kind="primary"]:hover:not(:disabled) {
+    box-shadow: 0 6px 16px rgba(79, 70, 229, 0.3);
+}
+
+div.stButton > button[kind="primary"]:disabled {
+    background: #E2E8F0;
+    color: #64748B;
+    box-shadow: none;
+    cursor: not-allowed;
+    opacity: 0.9;
+}
+
+div.stButton > button[kind="secondary"] {
+    border-radius: 10px;
+    border: 1px solid var(--cl-border);
+    font-weight: 600;
+    color: var(--cl-text-primary);
+    background-color: var(--cl-surface);
+    transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+div.stButton > button[kind="secondary"]:hover:not(:disabled) {
+    border-color: #C7D2FE;
+    background-color: #F8FAFF;
+}
+
+/* Skill Badges Wrap & Pills (Phase 2) */
+.cl-skills-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    margin-top: 0.45rem;
+}
+
+.cl-skill-pill {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.28rem 0.72rem;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    background: var(--cl-accent-soft);
+    color: #3730A3;
+    border: 1px solid #C7D2FE;
+}
+
+.cl-skill-pill-soft {
+    background: var(--cl-success-soft);
+    color: var(--cl-success);
+    border: 1px solid #A7F3D0;
+}
+

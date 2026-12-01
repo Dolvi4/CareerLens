@@ -1,0 +1,117 @@
+{
+  "Programming Languages": [
+    {"name": "Python", "aliases": ["python", "python3", "py"]},
+    {"name": "C", "aliases": ["c", "c language", "c programming"]},
+    {"name": "C++", "aliases": ["c++", "cpp", "c plus plus"]},
+    {"name": "Java", "aliases": ["java", "core java", "java se", "java ee"]},
+    {"name": "JavaScript", "aliases": ["javascript", "js", "ecmascript", "es6"]},
+    {"name": "TypeScript", "aliases": ["typescript", "ts"]},
+    {"name": "SQL", "aliases": ["sql", "structured query language"]},
+    {"name": "R", "aliases": ["r", "r programming", "r language"]},
+    {"name": "Go", "aliases": ["go", "golang", "go programming"]},
+    {"name": "C#", "aliases": ["c#", "c sharp", "csharp"]},
+    {"name": "PHP", "aliases": ["php"]},
+    {"name": "Kotlin", "aliases": ["kotlin"]},
+    {"name": "Bash", "aliases": ["bash", "shell scripting", "shell script"]}
+  ],
+  "Data Science": [
+    {"name": "Pandas", "aliases": ["pandas"]},
+    {"name": "NumPy", "aliases": ["numpy"]},
+    {"name": "Matplotlib", "aliases": ["matplotlib"]},
+    {"name": "Seaborn", "aliases": ["seaborn"]},
+    {"name": "SciPy", "aliases": ["scipy"]},
+    {"name": "Power BI", "aliases": ["power bi", "powerbi"]},
+    {"name": "Tableau", "aliases": ["tableau"]},
+    {"name": "Excel", "aliases": ["excel", "ms excel", "microsoft excel"]},
+    {"name": "Exploratory Data Analysis", "aliases": ["exploratory data analysis", "eda", "data analysis"]},
+    {"name": "Statistics", "aliases": ["statistics", "statistical analysis", "probability and statistics"]},
+    {"name": "Data Visualization", "aliases": ["data visualization", "data visualisation"]},
+    {"name": "Data Cleaning", "aliases": ["data cleaning", "data preprocessing", "data wrangling"]}
+  ],
+  "Machine Learning": [
+    {"name": "Scikit-learn", "aliases": ["scikit-learn", "scikit learn", "sklearn", "sci-kit learn"]},
+    {"name": "Machine Learning", "aliases": ["machine learning", "ml"]},
+    {"name": "Deep Learning", "aliases": ["deep learning", "dl"]},
+    {"name": "TensorFlow", "aliases": ["tensorflow", "tf"]},
+    {"name": "PyTorch", "aliases": ["pytorch", "torch"]},
+    {"name": "Keras", "aliases": ["keras"]},
+    {"name": "NLP", "aliases": ["nlp", "natural language processing"]},
+    {"name": "Computer Vision", "aliases": ["computer vision", "cv"]},
+    {"name": "OpenCV", "aliases": ["opencv", "cv2"]},
+    {"name": "XGBoost", "aliases": ["xgboost"]},
+    {"name": "LightGBM", "aliases": ["lightgbm"]},
+    {"name": "Feature Engineering", "aliases": ["feature engineering", "feature selection"]},
+    {"name": "Data Structures and Algorithms", "aliases": ["data structures and algorithms", "data structures & algorithms", "dsa", "data structures", "algorithms"]},
+    {"name": "TF-IDF", "aliases": ["tf-idf", "tfidf"]},
+    {"name": "Cosine Similarity", "aliases": ["cosine similarity"]}
+  ],
+  "AI and Generative AI": [
+    {"name": "Generative AI", "aliases": ["generative ai", "genai", "gen ai"]},
+    {"name": "LLMs", "aliases": ["llms", "llm", "large language models", "large language model"]},
+    {"name": "RAG", "aliases": ["rag", "retrieval augmented generation", "retrieval-augmented generation"]},
+    {"name": "Prompt Engineering", "aliases": ["prompt engineering", "prompt design"]},
+    {"name": "LangChain", "aliases": ["langchain"]},
+    {"name": "Hugging Face", "aliases": ["hugging face", "huggingface", "transformers"]},
+    {"name": "spaCy", "aliases": ["spacy"]},
+    {"name": "NLTK", "aliases": ["nltk"]},
+    {"name": "Google Gemini", "aliases": ["google gemini", "gemini api", "gemini"]},
+    {"name": "OpenAI API", "aliases": ["openai", "openai api", "gpt api"]},
+    {"name": "Fine-tuning", "aliases": ["fine-tuning", "fine tuning", "lora", "peft"]}
+  ],
+  "Web Development": [
+    {"name": "HTML", "aliases": ["html", "html5"]},
+    {"name": "CSS", "aliases": ["css", "css3"]},
+    {"name": "React", "aliases": ["react", "reactjs", "react.js"]},
+    {"name": "Node.js", "aliases": ["node.js", "nodejs", "node js"]},
+    {"name": "Express.js", "aliases": ["express.js", "expressjs", "express"]},
+    {"name": "Next.js", "aliases": ["next.js", "nextjs"]},
+    {"name": "FastAPI", "aliases": ["fastapi"]},
+    {"name": "Flask", "aliases": ["flask"]},
+    {"name": "Django", "aliases": ["django"]},
+    {"name": "Streamlit", "aliases": ["streamlit"]},
+    {"name": "REST APIs", "aliases": ["rest api", "rest apis", "restful api", "restful apis"]},
+    {"name": "Tailwind CSS", "aliases": ["tailwind css", "tailwindcss", "tailwind"]},
+    {"name": "Bootstrap", "aliases": ["bootstrap"]}
+  ],
+  "Databases": [
+    {"name": "MongoDB", "aliases": ["mongodb", "mongo"]},
+    {"name": "PostgreSQL", "aliases": ["postgresql", "postgres"]},
+    {"name": "MySQL", "aliases": ["mysql"]},
+    {"name": "SQLite", "aliases": ["sqlite", "sqlite3"]},
+    {"name": "Redis", "aliases": ["redis"]},
+    {"name": "Firebase", "aliases": ["firebase", "firestore"]},
+    {"name": "Oracle", "aliases": ["oracle sql", "oracle db", "oracle database"]},
+    {"name": "Vector Databases", "aliases": ["vector database", "vector databases", "chromadb", "pinecone", "faiss"]}
+  ],
+  "Cloud and DevOps": [
+    {"name": "AWS", "aliases": ["aws", "amazon web services"]},
+    {"name": "Azure", "aliases": ["azure", "microsoft azure"]},
+    {"name": "Google Cloud", "aliases": ["gcp", "google cloud", "google cloud platform"]},
+    {"name": "Docker", "aliases": ["docker"]},
+    {"name": "Kubernetes", "aliases": ["kubernetes", "k8s"]},
+    {"name": "Linux", "aliases": ["linux", "ubuntu"]},
+    {"name": "CI/CD", "aliases": ["ci/cd", "cicd", "github actions", "jenkins"]},
+    {"name": "MLflow", "aliases": ["mlflow"]}
+  ],
+  "Developer Tools": [
+    {"name": "Git", "aliases": ["git"]},
+    {"name": "GitHub", "aliases": ["github"]},
+    {"name": "VS Code", "aliases": ["vs code", "vscode", "visual studio code"]},
+    {"name": "Jupyter", "aliases": ["jupyter", "jupyter notebook", "jupyterlab", "google colab"]},
+    {"name": "Postman", "aliases": ["postman"]},
+    {"name": "Pytest", "aliases": ["pytest"]},
+    {"name": "PyMuPDF", "aliases": ["pymupdf", "fitz"]}
+  ],
+  "Soft Skills": [
+    {"name": "Communication", "aliases": ["communication", "communication skills", "verbal communication", "written communication"]},
+    {"name": "Teamwork", "aliases": ["teamwork", "team player", "collaboration", "team collaboration"]},
+    {"name": "Problem Solving", "aliases": ["problem solving", "problem-solving", "analytical thinking"]},
+    {"name": "Leadership", "aliases": ["leadership", "team leadership"]},
+    {"name": "Time Management", "aliases": ["time management"]},
+    {"name": "Critical Thinking", "aliases": ["critical thinking"]},
+    {"name": "Adaptability", "aliases": ["adaptability", "quick learner", "fast learner"]},
+    {"name": "Presentation Skills", "aliases": ["presentation skills", "public speaking"]},
+    {"name": "Agile", "aliases": ["agile", "scrum"]}
+  ]
+}
+
